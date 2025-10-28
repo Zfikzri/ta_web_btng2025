@@ -1,117 +1,359 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
-    <link rel="stylesheet" href="style.css">
-    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
-    <title>Portofolio --- Zidni Fikri As Sidqi💫💫</title>
-</head>
-<body>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet"/>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" rel="stylesheet"/>
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet"/>
+    <title>Portofolio — Zidni Fikri As Sidqi 💫</title>
+
+    <style>
+      :root{
+        --brand:#b74b4b;--ink:#161616
+        }
+      *{
+        scrollbar-width:thin;
+        scroll-behavior:smooth;
+        scrollbar-color:var(--brand) #333
+        }
+      body{
+        cursor:url("cursor.cur"),auto;
+        font-family:"Poppins",sans-serif
+        }
+      .text-brand{
+        color:var(--brand)
+        }
+      .bg-brand{
+        background-color:var(--brand)
+        }
+      .border-brand{
+        border-color:var(--brand)
+        }
+      .shadow-brand{
+        box-shadow:0 0 25px var(--brand)
+        }
+      .typing-text span{
+        position:relative
+        }
+      .typing-text span::before{
+        content:"Software Developer";
+        color:var(--brand);
+        animation:words 20s infinite
+        }
+      .typing-text span::after{
+        content:"";
+        position:absolute;
+        right:-8px;
+        top:0;
+        height:100%;
+        width:0;
+        border-left:3px solid var(--brand);
+        background:transparent;
+        animation:cursorBlink .6s steps(1) infinite
+        }
+      @keyframes cursorBlink{
+        50%{border-left-color:transparent}
+        }
+      @keyframes words{
+        0%,20%{content:"Frontend Developer"}
+        21%,40%{content:"Tech Enthusiast"}
+        41%,60%{content:"Web Designer"}
+        61%,80%{content:"High School Student"}
+        81%,100%{content:"UI/UX Designer"}
+        }
+      .floating-image{
+        z-index:10;
+        position:absolute;
+        width:150px;
+        height:150px;
+        border-radius:50%;
+        pointer-events:none;
+        animation:float 4s ease-in-out infinite,pop .5s ease-out
+        }
+      @keyframes float{
+        0%{transform:translateY(0)}
+        50%{transform:translateY(-20px)}
+        100%{transform:translateY(0)}
+        }
+      @keyframes pop{
+        0%{transform:scale(.5);opacity:0}
+        50%{transform:scale(1.2);opacity:1}
+        100%{transform:scale(1)}
+        }
+      @keyframes fadeOut{
+        0%{opacity:1}
+        100%{opacity:0}
+        }
+      @keyframes fadeIn{
+        0%{opacity:0}
+        100%{opacity:1}
+        }
+    </style>
+
+  </head>
+  <body class="bg-black text-white overflow-x-hidden">
+    <header class="fixed top-0 left-0 w-full z-[100] mt-5">
+      <div class="mx-auto max-w-7xl px-6 py-4 flex items-center justify-between">
+        <a href="#" class="text-brand font-extrabold text-3xl transition-transform duration-300 hover:scale-110">Zinn</a>
+        <nav class="hidden md:flex items-center">
+          <a href="#" class="text-white/90 ml-8 text-[1.125rem] border-b-4 border-transparent transition hover:text-[var(--brand)] hover:border-[var(--brand)]">Home</a>
+          <a href="#experience" class="text-white/90 ml-8 text-[1.125rem] border-b-4 border-transparent transition hover:text-[var(--brand)] hover:border-[var(--brand)]">Experience</a>
+          <a href="#contact" class="text-white/90 ml-8 text-[1.125rem] border-b-4 border-transparent transition hover:text-[var(--brand)] hover:border-[var(--brand)]">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <section id="home" class="min-h-screen pt-28 md:pt-36 pb-20">
+      <div class="max-w-7xl mx-auto px-6 grid md:grid-cols-2 gap-10 place-items-center">
+        <div class="rounded-full">
+          <img src="foto.jpg" alt="" class="relative w-[32vw] min-w-60 max-w-[420px] rounded-full shadow-brand transition duration-200 hover:scale-[1.01]"/>
+        </div>
+        <div>
+          <h1 class="text-[3.75rem] leading-tight font-bold">Hi, It's <span class="text-brand">Zidni Fikri</span></h1>
+          <h3 class="typing-text text-[2.25rem] font-bold mb-3">I'm a <span></span></h3>
+          <p class="text-[1rem] md:text-[1.05rem] text-white/80 max-w-[60ch]">
+            Hi Everyone, I'm Zidni, I'm a college student at Universitas Dian Nuswantoro. I am
+            majoring in Informatics Engineering. I want to find a job related to programming. I want to experience working with new people and improve my skills.
+          </p>
+          <div class="flex items-center gap-4 my-8">
+            <a href="https://www.linkedin.com/in/zidni-fikri-as-sidqi-6416ba291/" class="w-12 h-12 rounded-full border-2 border-brand grid place-items-center text-2xl text-brand transition hover:scale-110 hover:-translate-y-1 hover: shadow-brand"><i class="fa-brands fa-linkedin"></i></a>
+            <a href="https://github.com/Zfikzri/" class="w-12 h-12 rounded-full border-2 border-brand grid place-items-center text-2xl text-brand transition hover:scale-110 hover:-translate-y-1 hover:text-black shadow-brand"><i class="fa-brands fa-github"></i></a>
+            <a href="https://www.instagram.com/zfikrizinn" class="w-12 h-12 rounded-full border-2 border-brand grid place-items-center text-2xl text-brand transition hover:scale-110 hover:-translate-y-1 hover:text-black shadow-brand"><i class="fa-brands fa-instagram"></i></a>
+          </div>
+          <a href="/CV Zidni Fikri As Sidqi.pdf" class="inline-block rounded-full px-7 py-3 text-[1rem] font-semibold tracking-wider border-2 border-brand text-brand bg-black transition hover:scale-[1.03] hover:text-black shadow-brand">Open CV</a>
+        </div>
+      </div>
+    </section>
+
+    <div id="floating-image"></div>
+
+    <section id="experience" class="min-h-screen pt-10 pb-24">
+      <div class="max-w-7xl mx-auto px-6">
+        <h1 data-aos="fade-down" class="text-center text-[3rem] md:text-[3.75rem] font-extrabold mb-14"><span class="text-brand">My</span> Experience</h1>
+
+        <div class="grid justify-items-center sm:grid-cols-2 lg:grid-cols-2 gap-6 md:gap-8">
+          <article data-aos="fade-up" data-aos-delay="100" class="group relative rounded-2xl p-[1px] bg-[linear-gradient(to_bottom_right,var(--brand),rgba(183,75,75,0.2),transparent)]">
+            <div class="relative h-full rounded-2xl bg-white/5 backdrop-blur border border-white/10 transition-all duration-300 overflow-hidden group-hover:border-[var(--brand)]/40 group-hover:shadow-[0_10px_40px_-10px_rgba(183,75,75,.55)]">
+              <div class="relative overflow-hidden rounded-t-2xl">
+                <img src="experience1.png" alt="" class="h-56 w-full object-cover transition-transform duration-500 group-hover:scale-[1.05]"/>
+                <div class="pointer-events-none absolute inset-0 bg-gradient-to-t from-black/50 via-black/0"></div>
+                <div class="absolute left-4 top-4 flex items-center gap-2">
+                  <span class="inline-flex items-center gap-2 rounded-full bg-black/60 px-3 py-1 text-xs text-white"><i class="fa-brands fa-react text-cyan-300"></i> React</span>                </div>
+              </div>
+              <div class="p-5 flex flex-col gap-4">
+                <header>
+                  <h3 class="text-xl font-semibold">AI Image Analysis</h3>
+                  <p class="mt-1 text-sm text-white/70">Website Analisis gambar dengan output deskripsi dan deteksi objek yang ada di gambar.Menggunakan React dan API Gemini</p>
+                </header>
+                <ul class="flex flex-wrap gap-2 text-xs">
+                  <li class="rounded-full bg-white/10 border border-white/10 px-3 py-1">AI</li>
+                  <li class="rounded-full bg-white/10 border border-white/10 px-3 py-1">API</li>
+                  <li class="rounded-full bg-white/10 border border-white/10 px-3 py-1">UI Clean</li>
+                </ul>
+                <div class="mt-2 flex items-center justify-between">
+                  <a href="https://ai-images-analysis.vercel.app/" class="inline-flex items-center gap-2 rounded-full border border-[var(--brand)] text-[var(--brand)] px-4 py-2 text-sm font-semibold transition hover:bg-[var(--brand)] hover:text-black"><i class="fa-regular fa-eye"></i> Preview</a>
+                    <a href="https://github.com/Zfikzri/ai_images_analysis" target="_blank" class="inline-flex items-center justify-center w-9 h-9 rounded-full bg-white/10 border border-white/10 transition hover:bg-[var(--brand)] hover:text-black"><i class="fa-brands fa-github"></i></a>
+                </div>
+              </div>
+              <div class="pointer-events-none absolute -inset-40 opacity-0 group-hover:opacity-20 transition duration-500 bg-[radial-gradient(closest-side,rgba(183,75,75,.6),transparent)]"></div>
+            </div>
+          </article>
+
+          <article data-aos="fade-up" data-aos-delay="200" class="group relative rounded-2xl p-[1px] bg-[linear-gradient(to_bottom_right,var(--brand),rgba(183,75,75,0.2),transparent)]">
+            <div class="relative h-full rounded-2xl bg-white/5 backdrop-blur border border-white/10 transition-all duration-300 overflow-hidden group-hover:border-[var(--brand)]/40 group-hover:shadow-[0_10px_40px_-10px_rgba(183,75,75,.55)]">
+              <div class="relative overflow-hidden rounded-t-2xl">
+                <img src="experience2.png" alt="" class="h-56 w-full object-cover transition-transform duration-500 group-hover:scale-[1.05]"/>
+                <div class="pointer-events-none absolute inset-0 bg-gradient-to-t from-black/50 via-black/0"></div>
+                <div class="absolute left-4 top-4 flex items-center gap-2">
+                  <span class="inline-flex items-center gap-2 rounded-full bg-black/60 px-3 py-1 text-xs text-white"><i class="fa-brands fa-css text-red-400"></i> Tailwind CSS</span>
+                  <span class="inline-flex items-center gap-2 rounded-full bg-black/60 px-3 py-1 text-xs text-white"><i class="fa-brands fa-react text-cyan-300"></i> React</span>
+                </div>
+              </div>
+              <div class="p-5 flex flex-col gap-4">
+                <header>
+                  <h3 class="text-xl font-semibold">Sakedesu</h3>
+                  <p class="mt-1 text-sm text-white/70">Sakedesu adalah Website yang memberikan Informasi Anime,Mangan dan Character dengan lengkap.Menggunakan React,Tailwind dan API Jikan</p>
+                </header>
+                <ul class="flex flex-wrap gap-2 text-xs">
+                  <li class="rounded-full bg-white/10 border border-white/10 px-3 py-1">Vite</li>
+                  <li class="rounded-full bg-white/10 border border-white/10 px-3 py-1">API</li>
+                  <li class="rounded-full bg-white/10 border border-white/10 px-3 py-1">UI Unique</li>
+                </ul>
+                <div class="mt-2 flex items-center justify-between">
+                  <a href="https://sakedesu.vercel.app/" class="inline-flex items-center gap-2 rounded-full border border-[var(--brand)] text-[var(--brand)] px-4 py-2 text-sm font-semibold transition hover:bg-[var(--brand)] hover:text-black"><i class="fa-regular fa-eye"></i> Preview</a>
+                    <a href="https://github.com/Zfikzri/Sakedesu" target="_blank" class="inline-flex items-center justify-center w-9 h-9 rounded-full bg-white/10 border border-white/10 transition hover:bg-[var(--brand)] hover:text-black"><i class="fa-brands fa-github"></i></a>
+                </div>
+              </div>
+              <div class="pointer-events-none absolute -inset-40 opacity-0 group-hover:opacity-20 transition duration-500 bg-[radial-gradient(closest-side,rgba(183,75,75,.6),transparent)]"></div>
+            </div>
+          </article>
+
+          <article data-aos="fade-up" data-aos-delay="300" class="group relative rounded-2xl p-[1px] bg-[linear-gradient(to_bottom_right,var(--brand),rgba(183,75,75,0.2),transparent)]">
+            <div class="relative h-full rounded-2xl bg-white/5 backdrop-blur border border-white/10 transition-all duration-300 overflow-hidden group-hover:border-[var(--brand)]/40 group-hover:shadow-[0_10px_40px_-10px_rgba(183,75,75,.55)]">
+              <div class="relative overflow-hidden rounded-t-2xl">
+                <img src="experience3.png" alt="" class="h-56 w-full object-cover transition-transform duration-500 group-hover:scale-[1.05]"/>
+                <div class="pointer-events-none absolute inset-0 bg-gradient-to-t from-black/50 via-black/0"></div>
+                <div class="absolute left-4 top-4 flex items-center gap-2">
+                  <span class="inline-flex items-center gap-2 rounded-full bg-black/60 px-3 py-1 text-xs text-white"><i class="fa-brands fa-node-js text-green-300"></i> Node.js</span>
+                  <span class="inline-flex items-center gap-2 rounded-full bg-black/60 px-3 py-1 text-xs text-white"><i class="fa-solid fa-robot text-fuchsia-300"></i> Telegram Bot</span>
+                </div>
+              </div>
+              <div class="p-5 flex flex-col gap-4">
+                <header>
+                  <h3 class="text-xl font-semibold">ZiiBot — Telegram Bot</h3>
+                  <p class="mt-1 text-sm text-white/70">Bot Telegram (dev stage) pakai node-telegram-bot-api + beberapa API eksternal. Review: t.me/fkaz_bot</p>
+                </header>
+                <ul class="flex flex-wrap gap-2 text-xs">
+                  <li class="rounded-full bg-white/10 border border-white/10 px-3 py-1">Webhook</li>
+                  <li class="rounded-full bg-white/10 border border-white/10 px-3 py-1">Polling</li>
+                  <li class="rounded-full bg-white/10 border border-white/10 px-3 py-1">API</li>
+                </ul>
+                <div class="mt-2 flex items-center justify-between">
+                  <a href="/404.html" class="inline-flex items-center gap-2 rounded-full border border-[var(--brand)] text-[var(--brand)] px-4 py-2 text-sm font-semibold transition hover:bg-[var(--brand)] hover:text-black"><i class="fa-regular fa-eye"></i> Preview</a>
+                    <a href="https://github.com/Zfikzri" target="_blank" class="inline-flex items-center justify-center w-9 h-9 rounded-full bg-white/10 border border-white/10 transition hover:bg-[var(--brand)] hover:text-black"><i class="fa-brands fa-github"></i></a>
+                </div>
+              </div>
+              <div class="pointer-events-none absolute -inset-40 opacity-0 group-hover:opacity-20 transition duration-500 bg-[radial-gradient(closest-side,rgba(183,75,75,.6),transparent)]"></div>
+            </div>
+          </article>
+
+          <article data-aos="fade-up" data-aos-delay="200" class="group relative rounded-2xl p-[1px] bg-[linear-gradient(to_bottom_right,var(--brand),rgba(183,75,75,0.2),transparent)]">
+            <div class="relative h-full rounded-2xl bg-white/5 backdrop-blur border border-white/10 transition-all duration-300 overflow-hidden group-hover:border-[var(--brand)]/40 group-hover:shadow-[0_10px_40px_-10px_rgba(183,75,75,.55)]">
+              <div class="relative overflow-hidden rounded-t-2xl">
+                <img src="experience4.png" alt="" class="h-56 w-full object-cover transition-transform duration-500 group-hover:scale-[1.05]"/>
+                <div class="pointer-events-none absolute inset-0 bg-gradient-to-t from-black/50 via-black/0"></div>
+                <div class="absolute left-4 top-4 flex items-center gap-2">
+                  <span class="inline-flex items-center gap-2 rounded-full bg-black/60 px-3 py-1 text-xs text-white"><i class="fa-brands fa-css text-red-400"></i> Tailwind CSS</span>
+                  <span class="inline-flex items-center gap-2 rounded-full bg-black/60 px-3 py-1 text-xs text-white"><i class="fa-brands fa-react text-cyan-300"></i> React</span>
+                </div>
+              </div>
+              <div class="p-5 flex flex-col gap-4">
+                <header>
+                  <h3 class="text-xl font-semibold">Portofolio React</h3>
+                  <p class="mt-1 text-sm text-white/70">Ini adalah website portofolio saya bedanya cuman yang ini dibangun menggunakan react dan tailwind</p>
+                </header>
+                <ul class="flex flex-wrap gap-2 text-xs">
+                  <li class="rounded-full bg-white/10 border border-white/10 px-3 py-1">Portofolio</li>
+                  <li class="rounded-full bg-white/10 border border-white/10 px-3 py-1">UI Clean</li>
+                </ul>
+                <div class="mt-2 flex items-center justify-between">
+                  <a href="https://zidnifikriassidqi.vercel.app/" class="inline-flex items-center gap-2 rounded-full border border-[var(--brand)] text-[var(--brand)] px-4 py-2 text-sm font-semibold transition hover:bg-[var(--brand)] hover:text-black"><i class="fa-regular fa-eye"></i> Preview</a>                    
+                  <a href="https://github.com/Zfikzri/portofolio_react" target="_blank" class="inline-flex items-center justify-center w-9 h-9 rounded-full bg-white/10 border border-white/10 transition hover:bg-[var(--brand)] hover:text-black"><i class="fa-brands fa-github"></i></a>
+                </div>
+              </div>
+              <div class="pointer-events-none absolute -inset-40 opacity-0 group-hover:opacity-20 transition duration-500 bg-[radial-gradient(closest-side,rgba(183,75,75,.6),transparent)]"></div>
+            </div>
+          </article>
+
+          <article data-aos="fade-up" data-aos-delay="200" class="group relative rounded-2xl p-[1px] bg-[linear-gradient(to_bottom_right,var(--brand),rgba(183,75,75,0.2),transparent)]">
+            <div class="relative h-full rounded-2xl bg-white/5 backdrop-blur border border-white/10 transition-all duration-300 overflow-hidden group-hover:border-[var(--brand)]/40 group-hover:shadow-[0_10px_40px_-10px_rgba(183,75,75,.55)]">
+              <div class="relative overflow-hidden rounded-t-2xl">
+                <img src="experience5.png" alt="" class="h-56 w-full object-cover transition-transform duration-500 group-hover:scale-[1.05]"/>
+                <div class="pointer-events-none absolute inset-0 bg-gradient-to-t from-black/50 via-black/0"></div>
+                <div class="absolute left-4 top-4 flex items-center gap-2">
+                  <span class="inline-flex items-center gap-2 rounded-full bg-black/60 px-3 py-1 text-xs text-white"><i class="fa-brands fa-html text-red-400"></i>HTML</span>
+                  <span class="inline-flex items-center gap-2 rounded-full bg-black/60 px-3 py-1 text-xs text-white"><i class="fa-brands fa-css text-cyan-300"></i>CSS</span>
+                  <span class="inline-flex items-center gap-2 rounded-full bg-black/60 px-3 py-1 text-xs text-white"><i class="fa-brands fa-javascript text-cyan-300"></i>JavaScript</span>
+                </div>
+              </div>
+              <div class="p-5 flex flex-col gap-4">
+                <header>
+                  <h3 class="text-xl font-semibold">Mellifera Shop</h3>
+                  <p class="mt-1 text-sm text-white/70">Website toko penjualan madu biasa dengan landing page clean dan keren,menggunakan Native Web Development</p>
+                </header>
+                <ul class="flex flex-wrap gap-2 text-xs">
+                  <li class="rounded-full bg-white/10 border border-white/10 px-3 py-1">Native Development</li>
+                  <li class="rounded-full bg-white/10 border border-white/10 px-3 py-1">UI Clean</li>
+                </ul>
+                <div class="mt-2 flex items-center justify-between">
+                  <a href="/404.html" class="inline-flex items-center gap-2 rounded-full border border-[var(--brand)] text-[var(--brand)] px-4 py-2 text-sm font-semibold transition hover:bg-[var(--brand)] hover:text-black"><i class="fa-regular fa-eye"></i> Preview</a>
+                    <a href="https://github.com/Zfikzri/mellifera" target="_blank" class="inline-flex items-center justify-center w-9 h-9 rounded-full bg-white/10 border border-white/10 transition hover:bg-[var(--brand)] hover:text-black"><i class="fa-brands fa-github"></i></a>                  </div>
+              </div>
+              <div class="pointer-events-none absolute -inset-40 opacity-0 group-hover:opacity-20 transition duration-500 bg-[radial-gradient(closest-side,rgba(183,75,75,.6),transparent)]"></div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+ 
+
+    <section id="contact" class="relative min-h-screen py-20">
+      <div class="absolute inset-0 -z-10 opacity-30 bg-[radial-gradient(ellipse_at_top,rgba(183,75,75,.25),transparent_60%)]"></div>
+
+    <div class="max-w-7xl mx-auto px-6 grid lg:grid-cols-2 gap-12 items-center">
+        <div data-aos="fade-right" class="space-y-6">
+        <h2 class="text-4xl md:text-5xl font-extrabold leading-tight">
+            Ayo <span class="text-brand">buat</span> project <br class="hidden md:block"/>keren bersama
+        </h2>
+        <p class="text-white/70 max-w-prose">
+            Punya project, kolaborasi, atau sekadar say hi? Tinggalkan pesanmu.
+            Aku akan balas secepatnya. Prefer WhatsApp? masih bisa klik tombol di bawah ini.
+        </p>
+
+        <div class="flex flex-wrap gap-3 pt-2">
+            <a href="https://wa.me/6281286352159" target="_blank"
+            class="inline-flex items-center gap-2 rounded-full border border-[var(--brand)] text-[var(--brand)] px-5 py-2.5 font-semibold transition hover:bg-[var(--brand)] hover:text-black">
+            <i class="fa-brands fa-whatsapp"></i> WhatsApp
+            </a>
+            <a href="mailto:zfikzri07@gmail.com"
+            class="inline-flex items-center gap-2 rounded-full border border-white/15 text-white/90 px-5 py-2.5 font-semibold transition hover:bg-white/10">
+            <i class="fa-regular fa-envelope"></i> Email
+            </a>
+        </div>
+        </div>
+
     
-<header>
-    <a href="#" class="logo">Zinn</a>
-
-
-    <nav>
-        <a href="#" class="active">Home</a>
-        <a href="#experience">Experience</a>
-        <a href="#contact">Contact</a>
-    </nav>
-</header>
-<section class="home">
-   <div class="home-img">
-    <img src="foto.jpg" alt="">
-   </div>
-   <div class="home-content">
-    <h1>Hi, It's <span>Zidni Fikri</span></h1>
-    <h3 class="typing-text">I'm a <span></span></h3>
-    <p>Hi Everyone, I'm Zidni, I'm a student at SMK Raden Umar Said. I am majoring in software development. I want to find a job related to programming. I want to experience working with new people and improve my skills.</p>
-    <div class="social-icons">
-        <a href="https://www.linkedin.com/in/zidni-fikri-as-sidqi-6416ba291/ "><i class="fa-brands fa-linkedin"></i></a>
-        <a href="https://github.com/Zfikzri/"><i class="fa-brands fa-github"></i></a>
-        <a href="#"><i class="fa-brands fa-x-twitter"></i></a>
-        <a href="https://www.instagram.com/zfikrizinn"><i class="fa-brands fa-instagram"></i></a>
-    </div>
-    <a href="/CV Zidni Fikri As Sidqi.pdf" class="btn">Open CV</a>
-   </div>
-</section>
-
-<div id="chatbot-toggle" class="chatbot-toggle">
-    <button>💬</button>
-</div>
-
-<div id="floating-image">
-   
-</div>
-
-<section id="experience" class="experience">
-    <div class="experience-content">
-         <h1 data-aos="fade-down">My Experience</h1>
-        <div  class="card-content">
-            <div data-aos="fade-up" data-aos-delay="100" class="card">
-                <img src="experience1.png" alt="">
-                <h1>ZiiNime - AnimeList</h1>
-                <h3>ZiiNime is an AnimeList website with many features, using NextJS, database (PRISMA ORM), API from Jikan. The features are anime search, top trending anime, collection features, and anime details.</h3>
-                <button><a href="/404.html">View More</a></button>
-             </div>
-             <div data-aos="fade-up" data-aos-delay="200" class="card">
-                <img src="experience2.png" alt="">
-                <h1>ZiiNews - Portal News</h1>
-                <h3>ZiiNews is a news portal website using Laravel Ecosystem Technology Laravel Breeze.ReactJS, MySQL, TailwindCSS, features consist of CRUD (Create, Read, Delete, Update).</h3>
-                <button><a href="/404.html">View More</a></button>
-             </div>
-             <div data-aos="fade-up" data-aos-delay="300" class="card">
-                <img src="experience3.png" alt="">
-                <h1>ZiiBot - Telegram Bot</h1>
-                <h3>ZiiBot is a telegram Bot, this bot is still in the development stage, the technology used in making this bot is NodeJS, Use Library Node Telegram Bot and some APIs, Bot Review: t.me/fkaz_bot</h3>
-                <button><a href="/404.html">View More</a></button>
-             </div>
-        </div>
-    </div>
-</section>
-
-<section id="contact" class="contact">
-    <div class="contact-content">
-        <h1 data-aos="fade-left" data-aos-delay="100"><span>Thats All</span></h1>
-        <h1 data-aos="fade-up" data-aos-delay="300">Just Contact Me</h1>
-        <h1 data-aos="fade-right" data-aos-delay="600"><span>In WhatsApp</span></h1>
-        <a href="https://wa.me/6281286352159" target="_blank">
-            <img data-aos="flip-up" data-aos-delay="700" src="whatsapp.jpeg" alt="Chat di WhatsApp">
-          </a>
-          
-    </div>
-</section>
-
-
-<div id="chat-container" class="chat-container" >
-    <div class="chat-box">
-        <div class="chat-header">
-            <span>Lets Talk With Me!</span>
-            <button id="close-chat">X</button>
-        </div>
-        <div class="chat-body">
-            <div class="messages" id="messages">
-                <!-- Pesan akan muncul di sini -->
+        <div data-aos="fade-left" class="group relative rounded-2xl p-[1px] bg-[linear-gradient(to_bottom_right,var(--brand),rgba(183,75,75,0.25),transparent)]">
+            <div class="rounded-2xl bg-white/5 backdrop-blur border border-white/10 p-6 md:p-8">
+                <form action="#" method="POST" class="space-y-5">
+                    <input type="text" name="_hp" class="hidden" autocomplete="off"/>
+            <div class="grid md:grid-cols-2 gap-4">
+            <div>
+              <label for="name" class="block text-sm mb-1.5">Name</label>
+              <input id="name" name="name" type="text" required
+                 placeholder="Your name"
+                 class="w-full rounded-xl bg-black/30 border border-white/10 px-4 py-3 outline-none focus:ring-2 ring-offset-0 ring-[var(--brand)]/60 transition placeholder:text-white/40"/>
             </div>
-        </div>
-        <div class="chat-footer">
-            <div id="options">
-                <!-- Opsi akan dimuat di sini -->
+            <div>
+              <label for="email" class="block text-sm mb-1.5">Email</label>
+              <input id="email" name="email" type="email" required
+                     placeholder="you@mail.com"
+                     class="w-full rounded-xl bg-black/30 border border-white/10 px-4 py-3 outline-none focus:ring-2 ring-[var(--brand)]/60 transition placeholder:text-white/40"/>
             </div>
+            </div>
+
+            <div>
+                <label for="subject" class="block text-sm mb-1.5">Subject</label>
+                <input id="subject" name="subject" type="text" required
+                   placeholder="Project collab, internship, etc."
+                   class="w-full rounded-xl bg-black/30 border border-white/10 px-4 py-3 outline-none focus:ring-2 ring-[var(--brand)]/60 transition placeholder:text-white/40"/>
+            </div>
+
+            <div>
+                <label for="message" class="block text-sm mb-1.5">Message</label>
+                <textarea id="message" name="message" rows="5" required
+                    placeholder="Tell me a bit about your idea…"
+                    class="w-full resize-y rounded-xl bg-black/30 border border-white/10 px-4 py-3 outline-none focus:ring-2 ring-[var(--brand)]/60 transition placeholder:text-white/40"></textarea>
+            </div>
+            <div class="pt-2 flex items-center gap-3">
+                <button type="submit"
+                    class="inline-flex items-center justify-center gap-2 rounded-xl px-5 py-3 font-semibold border border-[var(--brand)] text-black bg-[var(--brand)] hover:scale-[1.02] active:scale-[.99] transition shadow-[0_10px_30px_-10px_rgba(183,75,75,.65)]">
+               <i class="fa-regular fa-paper-plane"></i> Send Message
+                </button>
+                <p id="form-status" class="text-sm text-white/60 hidden">Sending…</p>
+             </div>
+            </form>
+         </div>
         </div>
-    </div>
-</div>
-
-</section>
+     </div>
+    </section>
 
 
 
-<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
-<script src="script.js"></script>
-
-
-
-</body>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="script.js"></script>
+  </body>
 </html>
